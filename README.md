@@ -204,6 +204,639 @@ flowchart TD
 
 ---
 
+## 🔄 Agile Scrum Methodology
+
+SkillBridge follows the **Agile Scrum methodology**, an iterative and incremental software development approach in which the complete application is divided into smaller, manageable development cycles called sprints.
+
+The project is structured into three consecutive sprints covering database design, object-oriented programming, business logic, database integration, application development, testing and documentation.
+
+Each sprint builds upon the deliverables of the previous sprint.
+
+### 📋 Agile Project Overview
+
+| Parameter | Details |
+|---|---|
+| Methodology | Agile Scrum |
+| Project Name | SkillBridge |
+| Project Key | SB |
+| Total Sprints | 3 |
+| Planned Duration | 10 Working Days |
+| Technical Work Items | 40 |
+| Task Management Approach | Scrum Task Board |
+| Version Control | Git and GitHub |
+| Development Approach | Iterative and Incremental |
+| Application Architecture | Layered Architecture |
+
+---
+
+### 🔁 Agile Development Lifecycle
+
+```mermaid
+flowchart LR
+
+    A["Product Backlog"]
+    B["Sprint Planning"]
+    C["Sprint Backlog"]
+    D["Development"]
+    E["Testing"]
+    F["Sprint Review"]
+    G["Retrospective"]
+    H["Final Delivery"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G -->|Next Sprint| B
+    G -->|Final Sprint| H
+
+    style A fill:#17365D,color:#fff
+    style B fill:#2563EB,color:#fff
+    style C fill:#2563EB,color:#fff
+    style D fill:#00897B,color:#fff
+    style E fill:#D97706,color:#fff
+    style F fill:#7C3AED,color:#fff
+    style G fill:#475569,color:#fff
+    style H fill:#15803D,color:#fff
+```
+
+### 📅 Scrum Ceremonies
+
+The case study defines the following Scrum ceremonies and development practices.
+
+| Ceremony | Purpose | Frequency |
+|---|---|---|
+| Sprint Planning | Identify tasks, objectives and deliverables. | Beginning of each sprint |
+| Daily Stand-up | Discuss completed tasks, upcoming work and blockers. | Daily – 15 minutes |
+| Backlog Management | Organize requirements and prioritize tasks. | Throughout development |
+| Sprint Review | Demonstrate completed functionality to the trainer. | End of each sprint |
+| Sprint Retrospective | Identify improvements for the next sprint. | End of sprint – 10 minutes |
+| Final Demonstration | Present the integrated application and evidence. | Final sprint – 10 minutes |
+
+---
+
+## 📅 Sprint Planning and Execution
+
+The development activities are distributed across three sprints according to the original capstone requirements.
+
+```mermaid
+flowchart LR
+
+    A["SPRINT 1<br/>Database and Domain Model<br/>Days 1-3<br/>10 Tasks"]
+
+    B["SPRINT 2<br/>Data Access and Business Logic<br/>Days 4-7<br/>16 Tasks"]
+
+    C["SPRINT 3<br/>Application, Testing and Delivery<br/>Days 8-10<br/>14 Tasks"]
+
+    D["Integrated SkillBridge<br/>Application"]
+
+    A --> B
+    B --> C
+    C --> D
+
+    style A fill:#17365D,color:#fff
+    style B fill:#2563EB,color:#fff
+    style C fill:#00897B,color:#fff
+    style D fill:#15803D,color:#fff
+```
+
+### 📊 Sprint Implementation Dashboard
+
+| Sprint | Duration | Technical Tasks | Completed | Implementation |
+|---|---|---:|---:|---|
+| Sprint 1 | Days 1–3 | 10 | 10 | ✅ Complete |
+| Sprint 2 | Days 4–7 | 16 | 16 | ✅ Complete |
+| Sprint 3 | Days 8–10 | 14 | 14 | ✅ Complete |
+| **Total** | **10 Days** | **40** | **40** | **100%** |
+
+> [!NOTE]
+> The completion figures represent the technical work breakdown of the reference implementation. Actual Jira transitions, trainer approvals and final submission are tracked separately.
+
+---
+
+## 🟦 Sprint 1 — Database and Domain Model
+
+![Sprint](https://img.shields.io/badge/Sprint-01-17365D?style=for-the-badge)
+![Duration](https://img.shields.io/badge/Duration-3_Days-blue?style=for-the-badge)
+![Tasks](https://img.shields.io/badge/Tasks-10-success?style=for-the-badge)
+![Implementation](https://img.shields.io/badge/Implementation-Complete-brightgreen?style=for-the-badge)
+
+### 🎯 Sprint Objective
+
+Design and implement the foundational database structure and Python domain model required for the SkillBridge application.
+
+### 📝 Activities Performed
+
+| Task ID | Task Description | Status |
+|---|---|---|
+| SB-01 | Initialize the project and layered package structure. | ✅ Done |
+| SB-02 | Analyze functional requirements and business rules. | ✅ Done |
+| SB-03 | Design the Entity Relationship Diagram. | ✅ Done |
+| SB-04 | Normalize the database using Third Normal Form. | ✅ Done |
+| SB-05 | Create the SkillBridgeDB database and domain tables. | ✅ Done |
+| SB-06 | Implement primary keys, foreign keys and constraints. | ✅ Done |
+| SB-07 | Insert sample master and transaction data. | ✅ Done |
+| SB-08 | Develop SQL views and analytical reporting queries. | ✅ Done |
+| SB-09 | Implement eight Python entity classes. | ✅ Done |
+| SB-10 | Develop and verify database validation scripts. | ✅ Done |
+
+### 🏗️ Sprint 1 Development Workflow
+
+```mermaid
+flowchart TD
+
+    A["Requirement Analysis"]
+    B["ER Diagram Design"]
+    C["Database Normalization"]
+    D["Database Creation"]
+    E["Tables and Constraints"]
+    F["Sample Data"]
+    G["SQL Views and Reports"]
+    H["Python Entity Classes"]
+    I["Database Verification"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    E --> H
+    G --> I
+    H --> I
+
+    style A fill:#17365D,color:#fff
+    style D fill:#2563EB,color:#fff
+    style H fill:#00897B,color:#fff
+    style I fill:#15803D,color:#fff
+```
+
+<details>
+<summary><strong>📁 View Sprint 1 Files</strong></summary>
+
+```text
+entity/
+├── __init__.py
+├── employee.py
+├── role.py
+├── skill.py
+├── role_skill.py
+├── employee_skill.py
+├── course.py
+├── course_skill.py
+└── enrolment.py
+
+sql/
+├── 00_database.sql
+├── 01_tables.sql
+├── 02_sample_data.sql
+├── 03_reports.sql
+└── 04_verify_database.sql
+```
+
+</details>
+
+### 📚 Concepts Implemented
+
+- Database Management Systems
+- Entity Relationship Modelling
+- Third Normal Form (3NF)
+- Primary and Foreign Keys
+- Junction Tables
+- Database Constraints
+- SQL Joins
+- Aggregate Functions
+- SQL Views
+- Object-Oriented Programming
+- Encapsulation
+- Constructors
+- Properties and Accessors
+
+### 📦 Sprint 1 Deliverables
+
+| Deliverable | Outcome |
+|---|---|
+| ER Diagram | Eight domain entities and their relationships |
+| SQL Database | SkillBridgeDB |
+| Domain Tables | 8 |
+| Foreign Keys | 9 |
+| Dedicated Junction Tables | 3 |
+| Database Views | 2 |
+| Analytical Reports | 3 |
+| Entity Classes | 8 |
+| SQL Verification Checks | 25 |
+
+### ✅ Sprint 1 Outcome
+
+The database foundation and Python domain models were established, providing a structured and normalized data model for subsequent business logic development.
+
+**Git Milestone:** `sprint-1`
+
+---
+
+## 🟩 Sprint 2 — Data Access and Business Logic
+
+![Sprint](https://img.shields.io/badge/Sprint-02-00897B?style=for-the-badge)
+![Duration](https://img.shields.io/badge/Duration-4_Days-blue?style=for-the-badge)
+![Tasks](https://img.shields.io/badge/Tasks-16-success?style=for-the-badge)
+![Implementation](https://img.shields.io/badge/Implementation-Complete-brightgreen?style=for-the-badge)
+
+### 🎯 Sprint Objective
+
+Implement the application business logic, database connectivity, service abstraction, employee skill-gap analysis, course management and MongoDB activity logging.
+
+### 📝 Activities Performed
+
+| Task ID | Task Description | Status |
+|---|---|---|
+| SB-11 | Implement configuration management using configparser. | ✅ Done |
+| SB-12 | Establish SQL Server connectivity using pyodbc. | ✅ Done |
+| SB-13 | Establish MongoDB connectivity using pymongo. | ✅ Done |
+| SB-14 | Develop the abstract LearningService interface. | ✅ Done |
+| SB-15 | Implement master-data CRUD operations. | ✅ Done |
+| SB-16 | Implement role-skill requirement mapping. | ✅ Done |
+| SB-17 | Develop employee competency assessments. | ✅ Done |
+| SB-18 | Implement the skill-gap calculation algorithm. | ✅ Done |
+| SB-19 | Implement course-skill mapping. | ✅ Done |
+| SB-20 | Develop course enrolment and capacity management. | ✅ Done |
+| SB-21 | Implement all four mandatory business rules. | ✅ Done |
+| SB-22 | Implement enrolment lifecycle and FIFO waitlisting. | ✅ Done |
+| SB-23 | Implement automatic skill improvement after completion. | ✅ Done |
+| SB-24 | Implement database transactions, commit and rollback. | ✅ Done |
+| SB-25 | Develop custom exception classes. | ✅ Done |
+| SB-26 | Implement MongoDB activity logging and aggregation. | ✅ Done |
+
+### 🏗️ Sprint 2 Development Workflow
+
+```mermaid
+flowchart TD
+
+    A["Configuration Management"]
+    B["Database Connectivity"]
+    C["Abstract Service Interface"]
+    D["Service Implementation"]
+    E["Business Rule Validation"]
+    F["CRUD Operations"]
+    G["Skill-Gap Analysis"]
+    H["Course Management"]
+    I["Transaction Management"]
+    J[("SQL Server")]
+    K["Activity DAO"]
+    L[("MongoDB")]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    E --> G
+    E --> H
+    F --> I
+    G --> I
+    H --> I
+    I --> J
+    J -->|Activity Outbox| K
+    K --> L
+
+    style A fill:#17365D,color:#fff
+    style D fill:#2563EB,color:#fff
+    style E fill:#D97706,color:#fff
+    style J fill:#B91C1C,color:#fff
+    style L fill:#15803D,color:#fff
+```
+
+<details>
+<summary><strong>📁 View Sprint 2 Files</strong></summary>
+
+```text
+dao/
+├── __init__.py
+├── catalog.py
+├── rules.py
+├── learning_service.py
+├── learning_service_impl.py
+└── activity_dao.py
+
+exception/
+├── __init__.py
+└── errors.py
+
+util/
+├── __init__.py
+├── property_reader.py
+├── db_connection.py
+└── scripts.py
+
+sql/
+└── 05_activity_outbox.sql
+
+config.example.ini
+requirements.txt
+```
+
+</details>
+
+### 📚 Concepts Implemented
+
+- Abstraction
+- Inheritance
+- Polymorphism
+- Abstract Base Classes
+- Data Access Object Pattern
+- CRUD Operations
+- Parameterized SQL Queries
+- Database Connectivity
+- Exception Handling
+- Transaction Management
+- Context Managers
+- Python Collections
+- Configuration Management
+- MongoDB Document Operations
+- MongoDB Aggregation
+- Transactional Outbox Pattern
+
+### 📦 Sprint 2 Deliverables
+
+| Deliverable | Implementation |
+|---|---|
+| Configuration Management | PropertyReader |
+| SQL Connectivity | DBConnection |
+| MongoDB Connectivity | MongoConnection |
+| Service Interface | LearningService |
+| Service Implementation | LearningServiceImpl |
+| Business Validation | rules.py |
+| Custom Exceptions | errors.py |
+| Activity Logging | ActivityDAO |
+| Functional Requirements | FR1–FR5 |
+| Business Rules | BR1–BR4 |
+| Analytical Reports | R1–R3 |
+
+### ✅ Sprint 2 Outcome
+
+The application business logic was integrated with SQL Server and MongoDB. Employee assessments, course management, automatic waitlisting, skill improvements and activity logging were implemented through the service layer.
+
+**Git Milestone:** `sprint-2`
+
+---
+
+## 🟪 Sprint 3 — Application, Testing and Delivery
+
+![Sprint](https://img.shields.io/badge/Sprint-03-7C3AED?style=for-the-badge)
+![Duration](https://img.shields.io/badge/Duration-3_Days-blue?style=for-the-badge)
+![Tasks](https://img.shields.io/badge/Tasks-14-success?style=for-the-badge)
+![Implementation](https://img.shields.io/badge/Implementation-Complete-brightgreen?style=for-the-badge)
+
+### 🎯 Sprint Objective
+
+Integrate all application components into a complete menu-driven console application, perform automated testing, validate business scenarios and prepare the final technical documentation.
+
+### 📝 Activities Performed
+
+| Task ID | Task Description | Status |
+|---|---|---|
+| SB-27 | Develop the menu-driven MainModule. | ✅ Done |
+| SB-28 | Integrate all application layers. | ✅ Done |
+| SB-29 | Implement console input validation. | ✅ Done |
+| SB-30 | Integrate exception handling with the console. | ✅ Done |
+| SB-31 | Integrate analytical SQL reports. | ✅ Done |
+| SB-32 | Implement MongoDB activity menu operations. | ✅ Done |
+| SB-33 | Develop MongoDB demonstration data generation. | ✅ Done |
+| SB-34 | Develop 16 entity unit tests. | ✅ Done |
+| SB-35 | Develop 13 business-rule unit tests. | ✅ Done |
+| SB-36 | Develop 24 database integration tests. | ✅ Done |
+| SB-37 | Execute and verify reference test suites. | ✅ Done |
+| SB-38 | Validate mandatory demonstration scenarios A1 and A2. | ✅ Done |
+| SB-39 | Review code structure and technical documentation. | ✅ Done |
+| SB-40 | Prepare the complete GitHub README. | ✅ Done |
+
+### 🏗️ Sprint 3 Development Workflow
+
+```mermaid
+flowchart TD
+
+    A["Application Integration"]
+    B["Console Menu Development"]
+    C["Input Validation"]
+    D["Exception Handling"]
+    E["Unit Testing"]
+    F["Integration Testing"]
+    G["SQL Verification"]
+    H["Business Scenario Validation"]
+    I["Bug Fixing"]
+    J["Technical Documentation"]
+    K["Submission Preparation"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    D --> F
+    D --> G
+    E --> H
+    F --> H
+    G --> H
+    H -->|Issues Found| I
+    I --> E
+    H -->|Validation Passed| J
+    J --> K
+
+    style A fill:#17365D,color:#fff
+    style B fill:#2563EB,color:#fff
+    style E fill:#00897B,color:#fff
+    style F fill:#00897B,color:#fff
+    style G fill:#00897B,color:#fff
+    style I fill:#D97706,color:#fff
+    style K fill:#15803D,color:#fff
+```
+
+<details>
+<summary><strong>📁 View Sprint 3 Files</strong></summary>
+
+```text
+main/
+├── __init__.py
+├── main_module.py
+├── console.py
+├── setup_database.py
+├── check_connections.py
+├── verify_database.py
+├── entity_demo.py
+└── seed_mangodb.py
+
+tests/
+├── __init__.py
+├── test_entities.py
+├── test_rules.py
+└── live_checks.py
+
+docs/
+└── screenshots/
+
+evidence/
+README.md
+.gitignore
+```
+
+</details>
+
+### 📚 Concepts Implemented
+
+- Menu-driven Programming
+- Conditional Statements
+- Iterative Statements
+- Input Validation
+- Error Handling
+- Application Integration
+- Unit Testing
+- Integration Testing
+- Mocking
+- Assertions
+- Boundary Testing
+- Database Verification
+- Technical Documentation
+- Version Control
+
+### 📦 Sprint 3 Deliverables
+
+| Deliverable | Outcome |
+|---|---|
+| Console Menu | 19 functional options |
+| Entity Unit Tests | 16 |
+| Business Rule Unit Tests | 13 |
+| Database Integration Tests | 24 |
+| SQL Verification Checks | 25 |
+| Mandatory Demo Scenarios | A1 and A2 |
+| Application Documentation | README.md |
+| Activity Logging | MongoDB integration |
+
+### ✅ Sprint 3 Outcome
+
+All application modules were integrated into a single executable console application. Automated test suites, database verification scripts, business scenarios and technical documentation were prepared for final evaluation.
+
+**Git Milestone:** `sprint-3`
+
+---
+
+## 📊 Agile Project Analytics
+
+### Sprint-wise Task Distribution
+
+```mermaid
+pie showData
+    title Technical Work Items by Sprint
+    "Sprint 1 - Database and Domain Model" : 10
+    "Sprint 2 - Data Access and Business Logic" : 16
+    "Sprint 3 - Application and Testing" : 14
+```
+
+### Sprint-wise Technical Tasks
+
+```mermaid
+xychart-beta
+    title "Technical Tasks by Sprint"
+    x-axis ["Sprint 1", "Sprint 2", "Sprint 3"]
+    y-axis "Number of Tasks" 0 --> 20
+    bar [10, 16, 14]
+```
+
+### Cumulative Implementation Progress
+
+```mermaid
+xychart-beta
+    title "Cumulative Technical Tasks"
+    x-axis ["Start", "Sprint 1", "Sprint 2", "Sprint 3"]
+    y-axis "Completed Tasks" 0 --> 40
+    line [0, 10, 26, 40]
+```
+
+### Sprint Burndown Based on Task Allocation
+
+```mermaid
+xychart-beta
+    title "Remaining Technical Work Items"
+    x-axis ["Start", "Sprint 1", "Sprint 2", "Sprint 3"]
+    y-axis "Remaining Tasks" 0 --> 40
+    line [40, 30, 14, 0]
+```
+
+These charts visualize the sprint-level technical task breakdown. They are derived from the project plan and implementation summary.
+
+---
+
+## 📋 Scrum Task Board
+
+| 📝 To Do | 🔄 In Progress | ✅ Done |
+|---|---|---|
+| — | — | Database Design |
+| — | — | Entity Development |
+| — | — | SQL Server Connectivity |
+| — | — | MongoDB Connectivity |
+| — | — | Business Logic |
+| — | — | CRUD Operations |
+| — | — | Skill-Gap Analysis |
+| — | — | Course Management |
+| — | — | Exception Handling |
+| — | — | Console Application |
+| — | — | Automated Test Development |
+| — | — | Technical Documentation |
+
+### Technical Task Summary
+
+| Metric | Count |
+|---|---:|
+| Total Technical Tasks | 40 |
+| To Do | 0 |
+| In Progress | 0 |
+| Completed | 40 |
+| Reference Implementation Completion | 100% |
+
+---
+
+## 📑 Sprint Review Summary
+
+| Sprint | Primary Objective | Technical Outcome |
+|---|---|---|
+| Sprint 1 | Establish database and domain foundation | Database schema, relationships, SQL scripts and entity models |
+| Sprint 2 | Implement application business logic | Database connectivity, business rules, service layer and activity logging |
+| Sprint 3 | Integrate and validate application | Interactive console, automated testing and technical documentation |
+
+### Lessons Learned
+
+| Sprint | Key Learning | Improvement Opportunity |
+|---|---|---|
+| Sprint 1 | Importance of normalized database design | Identify relationship constraints during initial planning. |
+| Sprint 2 | Importance of reusable service methods and transactions | Reduce duplicated validation and database access logic. |
+| Sprint 3 | Importance of automated testing and integration | Introduce continuous integration for future releases. |
+
+---
+
+## 📌 Definition of Done
+
+A development task is considered complete when the applicable conditions are satisfied:
+
+- [x] Functional requirements are implemented.
+- [x] Business rules are enforced.
+- [x] Input validation is implemented.
+- [x] Custom exceptions are handled.
+- [x] Database operations use parameterized queries.
+- [x] Database resources are properly managed.
+- [x] Transaction handling is implemented.
+- [x] Automated tests are developed.
+- [x] Reference test suites are verified.
+- [x] Technical documentation is prepared.
+
+### Final Submission Checklist
+
+- [ ] Attach actual local execution screenshots.
+- [ ] Confirm local unit and integration test results.
+- [ ] Verify Git sprint tags.
+- [ ] Complete the final trainer demonstration.
+- [ ] Share the GitHub repository with the trainer and Hexavarsity.
+
+---
+
 ## 📂 Project Structure
 
 ```text
